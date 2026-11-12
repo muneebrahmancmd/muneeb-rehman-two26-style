@@ -1,0 +1,7 @@
+.lp-frame{position:relative;overflow:hidden;background:#0b0b0c;pointer-events:none}
+.lp-frame iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.lp-logo{font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:#fff;font-size:2.2em;line-height:1;text-align:center;display:block;padding:.2em}
+.lp-avatar{display:inline-flex;align-items:center;justify-content:center;background:#0b0b0c;color:#fff;font-weight:700;border-radius:50%}
+
+.project-work-wrapper,.porject-img-wrapper{width:100%}
+.lp-frame{min-width:0}

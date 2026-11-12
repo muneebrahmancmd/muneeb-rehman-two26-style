@@ -1,0 +1,157 @@
+<div class="projects-work-stack-html w-embed w-script"><!-- ======================================================= -->
+<!-- TWO 26 — WORK PAGE PROJECTS STACKING & CURSOR INFO        -->
+<!-- Paste in Webflow HTML Embed inside section-projects-work  -->
+<!-- or in Page Settings (Before </body>)                       -->
+<!-- -->
+<!-- Webflow Hierarchy Required:                               -->
+<!-- section-projects-work                                     -->
+<!--   └── section-projects-work-wrapper                       -->
+<!--         └── prjs-work-wrapper                             -->
+<!--               └── prjs-work-list (CMS Collection List)    -->
+<!--                     └── prjs-work-item (CMS Item, 100vh)  -->
+<!--                           └── project-work-wrapper        -->
+<!--                                 ├── prj-transiton-cover   -->
+<!--                                 │     └── prj-stroke (SVG)-->
+<!--                                 └── porject-img-wrapper   -->
+<!--                                       ├── prj-img         -->
+<!--                                       └── project-info    -->
+<!--                                             ├── project-pill-small -->
+<!--                                             ├── pill-wrap -->
+<!--                                             └── project-pill-small -->
+<!-- ======================================================= -->
+<!-- Functional Animation CSS (Zero Decorative Styles) -->
+<style>
+  /* Ensure parent sections allow sticky stacking */
+  .section-projects-work,
+  .section-projects-work-wrapper,
+  .prjs-work-wrapper,
+  .prjs-work-list {
+    overflow: visible !important;
+  }
+
+  /* Sticky Stacking Card Setup */
+  .prjs-work-item {
+    position: sticky !important;
+    top: 0 !important;
+    width: 100% !important;
+    overflow: hidden !important;
+    will-change: transform;
+  }
+
+  /* Desktop & Tablet Height (480px and above): 100vh / 100svh */
+  @media (min-width: 480px) {
+    .prjs-work-item {
+      height: 100vh !important;
+      height: 100svh !important;
+    }
+  }
+
+  /* Mobile Portrait Height (479px and below): 50svh (Eliminates extra bottom spacing) */
+  @media (max-width: 479px) {
+    .prjs-work-item {
+      height: 50svh !important;
+      height: 50svh !important;
+      min-height: auto !important;
+    }
+
+    .project-work-wrapper,
+    .porject-img-wrapper,
+    .project-img-wrapper {
+      position: relative !important;
+      height: 100% !important;
+    }
+  }
+
+  /* Transition Cover: Stretches full cover with visible SVG stroke */
+  .prj-transiton-cover,
+  .prj-transition-cover {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    pointer-events: none !important;
+    z-index: 10 !important;
+    overflow: visible !important;
+  }
+
+  .prj-stroke svg {
+    width: 100% !important;
+    height: 100% !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  /* Cursor Follower Floating Project Info (Desktop 992px+ with Fine Pointer Only) */
+  @media (min-width: 992px) and (hover: hover) and (pointer: fine) {
+    .prjs-work-item .project-info {
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      margin: 0 !important;
+      pointer-events: none !important;
+      will-change: transform;
+      transform: translate(-50%, -50%) scale(0);
+      transform-origin: center center;
+    }
+
+    .prjs-work-item .project-info > * {
+      will-change: transform;
+      transform-origin: center center;
+    }
+  }
+
+  /* Tablets & Below / Touch Devices (Anchored bottom: 0, right: 0) */
+  @media (max-width: 991px), (hover: none), (pointer: coarse) {
+    .porject-img-wrapper,
+    .project-img-wrapper,
+    .project-work-wrapper {
+      position: relative !important;
+    }
+
+    .prjs-work-item .project-info {
+      position: absolute !important;
+      bottom: 0 !important;
+      right: 0 !important;
+      top: auto !important;
+      left: auto !important;
+      margin: 0 !important;
+      transform: none !important;
+      pointer-events: auto !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      z-index: 20 !important;
+    }
+
+    .prjs-work-item .project-info > * {
+      transform: none !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+  }
+</style>
+<!--script:11-->
+</div><div class="section-projects-work-wrapper"><div class="prjs-work-wrapper w-dyn-list"><div class="prjs-work-list w-dyn-items" role="list"><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/sebg-style"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-rehman-sebg-style.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">Sebg Style</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Sebg Style</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">Sebg Style</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/crency-style"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-rehman-crency-style.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">CRENCY STYLE</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Crency Style</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">CRENCY STYLE</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/xp-desktop"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-rehman-xp-desktop.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">XP DESKTOP</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">XP Desktop</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">XP DESKTOP</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/pear-style"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-rehman-pear-style.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">PEAR STYLE</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Pear Style</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">PEAR STYLE</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/trionn-style"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-rehman-trionn-style.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">TRIONN STYLE</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">TRIONN Style</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">TRIONN STYLE</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/haqi-portfolio"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muna-haqi-portfolio.vercel.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">HAQI PORTFOLIO</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Haqi Portfolio</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">HAQI PORTFOLIO</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/muna-226"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muna-226.netlify.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">MUNA 226</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Muna 226</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">MUNA 226</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div><div class="prjs-work-item w-dyn-item" role="listitem"><a class="project-work-wrapper w-inline-block" href="/work/portfolio-50"><div class="prj-transiton-cover"><div class="prj-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1437 1046" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M-34 285.19C-34 285.19 880.011 -56.3096 880.011 188.169C880.011 432.648 -143.852 463.829 177 802.19C543.5 1188.69 1210.95 -1.17073 1314.37 285.19C1387.01 486.329 1261.5 1023.19 1261.5 1023.19" stroke="currentColor" stroke-width="100"></path>
+</svg>
+</div></div><div class="porject-img-wrapper"><div aria-label="Live preview" class="prj-img lp-frame" data-src="https://muneeb-portfolio-50.netlify.app/" role="img"><iframe loading="lazy" referrerpolicy="no-referrer" tabindex="-1" title="Live preview"></iframe></div></div><div class="project-info"><div class="project-pill-small translate"><div class="project-pill-text-small">Live website</div></div><div class="pill-wrap"><div class="project-pill-large"><h2 class="heading-3">PORTFOLIO 50</h2></div><div class="project-pill-small"><div class="project-pill-text-small">2026</div></div></div><div class="project-pill-small"><div class="project-pill-text-small">Web Design</div></div></div><div class="project-info-mobile"><div class="project-logo"><span class="lp-logo">Portfolio 50</span></div><div class="info-wrapper"><div class="project-name-mobile"><h2 class="heading-3">PORTFOLIO 50</h2></div><div class="project-industry-mobile"><div class="project-pill-text-small">Live website</div></div></div></div></a></div></div></div></div>
