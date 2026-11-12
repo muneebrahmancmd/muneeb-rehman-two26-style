@@ -1,0 +1,82 @@
+<div class="svg-bg-stroke w-embed"><svg fill="none" height="auto" viewbox="0 0 1500 1093" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M1500 0C687.437 32.0206 767.477 1069.1 4.43459e-05 1093" stroke="#FF5400" stroke-linecap="round" stroke-width="1000"></path>
+<path d="M0 0C812.563 32.0206 732.523 1069.1 1500 1093" stroke="#F9E2E1" stroke-linecap="round" stroke-width="3000"></path>
+</svg>
+</div><div class="loader-inner"><div class="code-embed-9 w-embed w-script"><!-- ======================================================= -->
+<!-- TWO 26 FULL PAGE LOADER COMPONENT                         -->
+<!-- Paste in Webflow HTML Embed inside .logo-animation        -->
+<!-- or in Page Settings (Before </body>)                      -->
+<!-- -->
+<!-- Webflow Structure in your Navigator:                      -->
+<!-- .loader                                                   -->
+<!--   ├── .svg-bg-stroke  (Your existing BG SVG Embed)        -->
+<!--   └── .loader-inner                                       -->
+<!--         └── .logo-animation (Embed with TWO 26 SVG below) -->
+<!-- ======================================================= -->
+<!-- Inline TWO 26 Logo SVG (Place inside .logo-animation) -->
+<svg class="two26-logo-svg" fill="none" height="auto" style="visibility: hidden; width: 100%; max-width: 1451px; height: auto" viewbox="0 0 1451 1004" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M30 700C250 560 420 820 700 640S1150 430 1420 600" stroke="#FF5400" stroke-width="19" stroke-linecap="round" fill="none"></path>
+<path d="M495.81 840.25Q531.95 810.38 552.79 791.20Q573.63 772.02 588.01 751.00Q602.39 729.98 602.39 710.07Q602.39 694.95 595.39 686.46Q588.38 677.98 574.36 677.98Q560.35 677.98 552.42 688.49Q544.49 699.00 544.49 718.18H483.64Q484.38 686.83 497.10 665.81Q509.82 644.79 530.66 634.83Q551.50 624.87 576.95 624.87Q620.83 624.87 643.14 647.37Q665.46 669.87 665.46 706.01Q665.46 745.47 638.53 779.21Q611.61 812.96 569.94 845.04H669.51V896.31H484.38V849.47Q496.92 839.51 495.81 840.25Z" fill="#FF5400" stroke="#FF5400"></path>
+<path d="M888.38 676.14Q867.36 676.14 858.14 694.39Q848.92 712.65 848.55 752.11Q856.66 739.20 871.97 731.82Q887.27 724.45 905.71 724.45Q941.85 724.45 963.80 747.31Q985.74 770.18 985.74 811.12Q985.74 838.04 974.86 858.32Q963.98 878.60 943.14 890.04Q922.31 901.47 893.91 901.47Q837.12 901.47 814.99 865.88Q792.86 830.29 792.86 763.54Q792.86 693.47 816.28 659.36Q839.70 625.24 891.33 625.24Q918.99 625.24 937.98 636.12Q956.97 647.00 966.75 664.70Q976.52 682.41 978.36 703.43H919.73Q916.78 689.78 909.40 682.96Q902.02 676.14 888.38 676.14ZM853.71 810.38Q853.71 828.08 863.48 838.04Q873.26 848.0 891.33 848.0Q907.56 848.0 916.96 838.22Q926.36 828.45 926.36 811.48Q926.36 794.15 917.14 784.19Q907.92 774.24 890.59 774.24Q874.73 774.24 864.22 783.64Q853.71 793.04 853.71 810.38Z" fill="#FF5400" stroke="#FF5400"></path>
+<path d="M300 960H1150" stroke="#FF5400" stroke-width="19" fill="none"></path>
+<path d="M607.61 141.53V500.0H520.29V285.02L440.12 500.0H369.65L288.97 284.51V500.0H201.65V141.53H304.80L405.40 389.70L504.97 141.53Z" fill="#FF5400" stroke="#FF5400"></path>
+<path d="M1014.46 500.0 939.91 364.68H918.97V500.0H831.65V141.53H978.21Q1020.59 141.53 1050.46 156.34Q1080.34 171.14 1095.14 196.93Q1109.95 222.72 1109.95 254.38Q1109.95 290.12 1089.78 318.21Q1069.61 346.29 1030.29 358.04L1113.02 500.0ZM918.97 302.89H973.10Q997.10 302.89 1009.10 291.14Q1021.10 279.40 1021.10 257.95Q1021.10 237.53 1009.10 225.78Q997.10 214.04 973.10 214.04H918.97Z" fill="#FF5400" stroke="#FF5400"></path>
+</svg>
+<style>
+  /* Ensure loader container covers the entire viewport */
+  .loader {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    pointer-events: all;
+  }
+
+  /* Background SVG layer covering entire viewport */
+  .svg-bg-stroke {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .svg-bg-stroke svg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Centered logo content */
+  .loader-inner {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 1451px;
+    padding: 2rem;
+    pointer-events: none;
+  }
+
+  .logo-animation,
+  .loader-inner svg,
+  .two26-logo-svg {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    visibility: hidden; /* Option B: Keeps SVG in layout tree so getBBox() calculates accurately */
+  }
+</style>
+<!--script:1-->
+</div></div>
